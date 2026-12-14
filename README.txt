@@ -1,4 +1,5 @@
 WEB CHI TIÊU
+Phát triển bởi longnguyxn
 ============
 Trang web quản lý thu chi cá nhân, gói trong một file (HTML/CSS/JS), không cần cài đặt.
 
@@ -29,10 +30,10 @@ TÍNH NĂNG
 15. Chân trang: liên kết nhanh tới các phần và chức năng chính.
 
 GHI CHÚ PHIÊN BẢN
-- Bản gộp lấy "so-chi-tieu-icon-fixed" làm nền: bảng lệnh 046, gợi ý số tiền, cặp phông 303, xoá có hoàn tác 470, footer 418, icon danh mục đã sửa. Đã bỏ các phần trùng của bản cũ (ô tìm kiếm 429, nút giữ-để-xoá nhỏ ở từng dòng).
 - Bản này: thêm biểu đồ tròn thu nhập vuốt ngang cùng biểu đồ chi; gợi ý số tiền cho ô thu; tab Thu vào, bảng lệnh, menu nhanh và CSV đều gồm cả khoản thu; chân trang cùng khung với các thẻ.
 - Đã sửa: số liệu theo kỳ tự cập nhật khi để trang mở lâu; lịch chỉ vẽ lại một lần mỗi lần cập nhật; nút Giữ để xoá hiện cả khi chỉ có khoản thu; ô vuông thừa ở nút menu nhanh sau khi chạm; chặn công thức độc hại trong CSV.
 - Tối ưu: vòng lặp con trỏ chỉ chạy khi di chuột; bỏ CSS và mã dot grid không dùng.
 
 GIẤY PHÉP
+(c) Copyright by longnguyxn
 Các thành phần giao diện: MIT (c) 2026 Seokwoooo, https://lucianlabs.dev/uxui-prompt
